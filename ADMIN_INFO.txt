@@ -1,0 +1,45 @@
+===========================================
+NOTLAN - ADMIN BİLGİLERİ
+===========================================
+
+ADMIN OLUŞTURMA:
+1. Tarayıcıda şu adrese gidin:
+   http://localhost/n.otlan/config/create_admin.php
+
+2. Varsayılan bilgiler:
+   E-posta: admin@notlan.com
+   Şifre: Admin123!
+
+3. İşlem tamamlandıktan sonra create_admin.php dosyasını SİLİN!
+
+===========================================
+
+VERİTABANI GÜNCELLEMELERİ:
+1. phpMyAdmin'de şu SQL dosyasını çalıştırın:
+   config/add_social_features.sql
+
+2. Bu dosya şunları ekler:
+   - likes tablosu (beğeniler)
+   - favorites tablosu (favoriler)
+   - notifications tablosu (bildirimler)
+   - users tablosuna is_admin sütunu
+   - comments tablosuna genişletilmiş yorum desteği
+
+===========================================
+
+ÖZELLİKLER:
+✓ Beğenme sistemi (notlar, PDF'ler, sınavlar, forum, projeler)
+✓ Favorileme sistemi
+✓ Bildirim sistemi (beğeni, yorum, favori)
+✓ Profil sayfası (istatistikler, favoriler)
+✓ Admin paneli (istatistikler, kullanıcı yönetimi)
+
+===========================================
+
+GÜVENLİK UYARISI:
+- Admin oluşturduktan sonra create_admin.php dosyasını mutlaka silin!
+- Güçlü bir şifre kullanın!
+- Admin paneline sadece güvenilir kişiler erişebilir!
+
+===========================================
+
